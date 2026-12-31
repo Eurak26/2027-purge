@@ -3,7 +3,7 @@ A repository that purges micropedia main page.
 name: Purge Main Page
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 jobs:
   purge:
